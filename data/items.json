@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop Pro",
+    "category": "Electronics",
+    "price": 2499
+  },
+  {
+    "id": 2,
+    "name": "Noise Cancelling Headphones",
+    "category": "Electronics",
+    "price": 399
+  },
+  {
+    "id": 3,
+    "name": "Ultra‑Wide Monitor",
+    "category": "Electronics",
+    "price": 999
+  },
+  {
+    "id": 4,
+    "name": "Ergonomic Chair",
+    "category": "Furniture",
+    "price": 799
+  },
+  {
+    "id": 5,
+    "name": "Standing Desk",
+    "category": "Furniture",
+    "price": 1199
+  },
+  {
+    "id": 1757045790901,
+    "name": "Jeans Trouser",
+    "category": "Fashion",
+    "price": 2500
+  },
+  {
+    "name": "Test Name",
+    "category": "Test Category",
+    "price": 100,
+    "id": 1757061409852
+  },
+  {
+    "name": "Test Name",
+    "category": "Test Category",
+    "price": 100,
+    "id": 1757069370239
+  },
+  {
+    "name": "Test Name",
+    "category": "Test Category",
+    "price": 100,
+    "id": 1757069655898
+  },
+  {
+    "name": "Test Name",
+    "category": "Test Category",
+    "price": 100,
+    "id": 1757070022033
+  }
+]
